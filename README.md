@@ -3,7 +3,7 @@
 A **pure-userspace WiFi Calling (VoWiFi / IMS-over-WiFi) engine** for Ubuntu Touch.
 
 I'm into open source and have **no mobile coverage at home** — WiFi Calling was
-the one thing I needed to switch to Ubuntu Touch full-time, so I built it.
+the one thing I needed to switch to Ubuntu Touch full-time, so I built it with claude.
 Sharing it here in the hope it's useful, and to find testers on other devices
 and operators.
 
