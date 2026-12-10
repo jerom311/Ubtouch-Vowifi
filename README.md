@@ -1,6 +1,6 @@
 # Ubtouch-VoWiFi
 
-<img src="screenshot20261210_073121978[1].png" width="400" alt="VoWiFi running on billie">
+![Texte alternatif](ubvowifi.png)
 
 A **pure-userspace WiFi Calling (VoWiFi / IMS-over-WiFi) engine** for Ubuntu Touch.
 
