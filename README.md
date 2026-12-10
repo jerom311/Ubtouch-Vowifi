@@ -1,5 +1,7 @@
 # Ubtouch-VoWiFi
-![Texte alternatif](screenshot20261210_073121978[1].png)
+
+<img src="screenshot20261210_073121978[1].png" width="400" alt="VoWiFi running on billie">
+
 A **pure-userspace WiFi Calling (VoWiFi / IMS-over-WiFi) engine** for Ubuntu Touch.
 
 I'm into open source and have **no mobile coverage at home** — WiFi Calling was
